@@ -1,0 +1,17 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://www.planodesaude.wiki.br/sitemap.xml
+
+# Crawl-delay para evitar sobrecarga
+Crawl-delay: 1
+
+# Bloquear arquivos desnecessários
+Disallow: /*.md$
+Disallow: /img/
+
+# Permitir apenas a home page por enquanto
+Allow: /index.html
+Allow: /
+

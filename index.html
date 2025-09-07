@@ -1,0 +1,643 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-N7Q7XMDD');</script>
+  <!-- End Google Tag Manager -->
+
+  <title>Plano de Saúde — Compare e Escolha o Melhor para Você | planodesaude.wiki.br</title>
+  <meta name="description" content="Compare planos de saúde das principais operadoras: Amil, Hapvida, SulAmérica, Bradesco Saúde e Unimed. Preços atualizados e rede credenciada completa." />
+
+  <link rel="canonical" href="https://www.planodesaude.wiki.br/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Plano de Saúde — Compare e Escolha o Melhor para Você" />
+  <meta property="og:description" content="Compare planos de saúde das principais operadoras: Amil, Hapvida, SulAmérica, Bradesco Saúde e Unimed. Preços atualizados e rede credenciada completa." />
+  <meta property="og:url" content="https://www.planodesaude.wiki.br/" />
+  <meta property="og:image" content="https://www.planodesaude.wiki.br/assets/img/og-home.jpg" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Plano de Saúde — Compare e Escolha o Melhor para Você" />
+  <meta name="twitter:description" content="Compare planos de saúde das principais operadoras: Amil, Hapvida, SulAmérica, Bradesco Saúde e Unimed. Preços atualizados e rede credenciada completa." />
+  <meta name="twitter:image" content="https://www.planodesaude.wiki.br/assets/img/og-home.jpg" />
+
+  <!-- CSS crítico inline -->
+  <style>
+    :root { 
+      line-height: 1.6; 
+      --primary-color: #2563eb;
+      --secondary-color: #1e40af;
+      --accent-color: #3b82f6;
+      --text-color: #1f2937;
+      --text-light: #6b7280;
+      --bg-light: #f9fafb;
+      --border-color: #e5e7eb;
+      --success-color: #059669;
+    }
+    * { box-sizing: border-box; }
+    body { 
+      margin:0; 
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; 
+      color: var(--text-color); 
+      background: #fff; 
+      line-height: 1.6;
+    }
+    img { max-width:100%; height:auto; display:block; }
+    a { color: var(--primary-color); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { 
+      width: min(1200px, 95%); 
+      margin: 0 auto; 
+      padding: 0 1rem;
+    }
+    .hero { 
+      background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+      color: white;
+      padding: 3rem 0;
+      text-align: center;
+    }
+    .hero h1 { 
+      font-size: clamp(2rem, 4vw, 3rem); 
+      margin: 0 0 1rem 0; 
+      font-weight: 700;
+    }
+    .hero p { 
+      font-size: 1.2rem; 
+      margin: 0 0 2rem 0; 
+      opacity: 0.9;
+    }
+    .btn { 
+      display: inline-block; 
+      padding: 1rem 2rem; 
+      background: white; 
+      color: var(--primary-color); 
+      border-radius: 8px; 
+      font-weight: 600; 
+      text-decoration: none; 
+      transition: transform 0.2s;
+    }
+    .btn:hover { 
+      transform: translateY(-2px); 
+      text-decoration: none;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    }
+    .section { padding: 3rem 0; }
+    .section:nth-child(even) { background: var(--bg-light); }
+    .grid { 
+      display: grid; 
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+      gap: 2rem; 
+      margin: 2rem 0;
+    }
+    .card { 
+      background: white; 
+      padding: 2rem; 
+      border-radius: 12px; 
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      border: 1px solid var(--border-color);
+    }
+    .card h3 { 
+      color: var(--primary-color); 
+      margin: 0 0 1rem 0; 
+      font-size: 1.25rem;
+    }
+    .feature-list { 
+      list-style: none; 
+      padding: 0; 
+      margin: 1rem 0;
+    }
+    .feature-list li { 
+      padding: 0.5rem 0; 
+      display: flex; 
+      align-items: center;
+    }
+    .feature-list li::before { 
+      content: "✓"; 
+      color: var(--success-color); 
+      font-weight: bold; 
+      margin-right: 0.5rem;
+    }
+    .operadoras { 
+      display: grid; 
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+      gap: 1.5rem; 
+      margin: 2rem 0;
+    }
+    .operadora { 
+      background: white; 
+      padding: 1.5rem; 
+      border-radius: 8px; 
+      border: 1px solid var(--border-color);
+      text-align: center;
+    }
+    .operadora h3 { 
+      color: var(--primary-color); 
+      margin: 0 0 0.5rem 0;
+    }
+    .operadora p { 
+      color: var(--text-light); 
+      margin: 0;
+    }
+    .contato { 
+      background: var(--primary-color); 
+      color: white; 
+      padding: 2rem; 
+      border-radius: 12px; 
+      margin: 2rem 0;
+    }
+    .contato h3 { 
+      margin: 0 0 1rem 0; 
+      font-size: 1.5rem;
+    }
+    .telefone { 
+      display: block; 
+      padding: 0.75rem 0; 
+      font-size: 1.1rem; 
+      font-weight: 600;
+    }
+    .telefone:hover { 
+      text-decoration: none; 
+      opacity: 0.8;
+    }
+    .steps { 
+      counter-reset: step-counter; 
+      margin: 2rem 0;
+    }
+    .step { 
+      counter-increment: step-counter; 
+      margin: 1.5rem 0; 
+      padding-left: 3rem; 
+      position: relative;
+    }
+    .step::before { 
+      content: counter(step-counter); 
+      position: absolute; 
+      left: 0; 
+      top: 0; 
+      background: var(--primary-color); 
+      color: white; 
+      width: 2rem; 
+      height: 2rem; 
+      border-radius: 50%; 
+      display: flex; 
+      align-items: center; 
+      justify-content: center; 
+      font-weight: bold;
+    }
+    .cta-final { 
+      text-align: center; 
+      background: var(--bg-light); 
+      padding: 3rem 2rem; 
+      border-radius: 12px; 
+      margin: 2rem 0;
+    }
+    .cta-final h2 { 
+      color: var(--primary-color); 
+      margin: 0 0 1rem 0;
+    }
+    .cta-final p { 
+      font-size: 1.1rem; 
+      margin: 0 0 2rem 0;
+    }
+    footer { 
+      background: var(--text-color); 
+      color: white; 
+      padding: 2rem 0; 
+      text-align: center;
+    }
+    footer p { 
+      margin: 0; 
+      opacity: 0.8;
+    }
+    h1, h2, h3 { line-height: 1.2; }
+    h2 { color: var(--primary-color); margin: 2rem 0 1rem 0; }
+    h3 { margin: 1.5rem 0 0.5rem 0; }
+    @media (max-width: 768px) {
+      .container { padding: 0 0.5rem; }
+      .hero { padding: 2rem 0; }
+      .section { padding: 2rem 0; }
+      .grid { grid-template-columns: 1fr; }
+      .operadoras { grid-template-columns: 1fr; }
+    }
+  </style>
+
+  <!-- JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"WebPage",
+    "name":"Plano de Saúde — Compare e Escolha o Melhor para Você",
+    "url":"https://www.planodesaude.wiki.br/",
+    "description":"Compare planos de saúde das principais operadoras: Amil, Hapvida, SulAmérica, Bradesco Saúde e Unimed. Preços atualizados e rede credenciada completa.",
+    "breadcrumb":{
+      "@type":"BreadcrumbList",
+      "itemListElement":[
+        {"@type":"ListItem","position":1,"name":"Início","item":"https://www.planodesaude.wiki.br/"}
+      ]
+    },
+    "mainEntity":{
+      "@type":"Organization",
+      "name":"Plano de Saúde Wiki",
+      "url":"https://www.planodesaude.wiki.br/",
+      "description":"Site especializado em comparação de planos de saúde no Brasil"
+    }
+  }
+  </script>
+
+  <!-- CSS adicional minificado inline -->
+  <style>
+    /* CSS Global Minificado - Plano de Saúde Wiki */
+    *,*::before,*::after{box-sizing:border-box}html{line-height:1.15;-webkit-text-size-adjust:100%}body{margin:0;font-family:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;line-height:1.6;color:#1f2937;background:#fff}h1,h2,h3,h4,h5,h6{margin:0;font-weight:600;line-height:1.2}p{margin:0 0 1rem 0}a{color:#2563eb;text-decoration:none;transition:color 0.2s}a:hover{color:#1e40af;text-decoration:underline}img{max-width:100%;height:auto;display:block}ul,ol{margin:0;padding:0}li{list-style:none}button,input,select,textarea{font-family:inherit;font-size:inherit;line-height:inherit;margin:0}button{cursor:pointer;border:none;background:none}table{border-collapse:collapse;border-spacing:0}
+    :root{--primary:#2563eb;--primary-dark:#1e40af;--accent:#3b82f6;--text:#1f2937;--text-light:#6b7280;--bg-light:#f9fafb;--border:#e5e7eb;--success:#059669;--white:#fff;--shadow:0 2px 8px rgba(0,0,0,0.1);--shadow-lg:0 4px 12px rgba(0,0,0,0.15);--radius:8px;--radius-lg:12px;--transition:all 0.2s ease}
+    .container{width:min(1200px,95%);margin:0 auto;padding:0 1rem}.grid{display:grid;gap:2rem}.grid-2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}.grid-3{grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}.grid-4{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+    .btn{display:inline-block;padding:1rem 2rem;background:var(--primary);color:var(--white);border-radius:var(--radius);font-weight:600;text-decoration:none;transition:var(--transition);border:1px solid var(--primary)}.btn:hover{background:var(--primary-dark);transform:translateY(-2px);box-shadow:var(--shadow-lg);text-decoration:none}.btn-outline{background:transparent;color:var(--primary);border:1px solid var(--primary)}.btn-outline:hover{background:var(--primary);color:var(--white)}.btn-white{background:var(--white);color:var(--primary)}.btn-white:hover{background:var(--bg-light)}
+    .card{background:var(--white);padding:2rem;border-radius:var(--radius-lg);box-shadow:var(--shadow);border:1px solid var(--border);transition:var(--transition)}.card:hover{transform:translateY(-2px);box-shadow:0 4px 16px rgba(0,0,0,0.15)}.card h3{color:var(--primary);margin:0 0 1rem 0;font-size:1.25rem}.card p{margin:0;color:var(--text-light)}
+    .hero{background:linear-gradient(135deg,var(--primary) 0%,var(--primary-dark) 100%);color:var(--white);padding:3rem 0;text-align:center}.hero h1{font-size:clamp(2rem,4vw,3rem);margin:0 0 1rem 0;font-weight:700}.hero p{font-size:1.2rem;margin:0 0 2rem 0;opacity:0.9}
+    .section{padding:3rem 0}.section:nth-child(even){background:var(--bg-light)}
+    .feature-list{list-style:none;padding:0;margin:1rem 0}.feature-list li{padding:0.5rem 0;display:flex;align-items:center}.feature-list li::before{content:"✓";color:var(--success);font-weight:bold;margin-right:0.5rem;font-size:1.1rem}
+    .steps{counter-reset:step-counter;margin:2rem 0}.step{counter-increment:step-counter;margin:1.5rem 0;padding-left:3rem;position:relative}.step::before{content:counter(step-counter);position:absolute;left:0;top:0;background:var(--primary);color:var(--white);width:2rem;height:2rem;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:bold;font-size:0.9rem}
+    .contato{background:var(--primary);color:var(--white);padding:2rem;border-radius:var(--radius-lg);margin:2rem 0}.contato h3{margin:0 0 1rem 0;font-size:1.5rem}.telefone{display:block;padding:0.75rem 0;font-size:1.1rem;font-weight:600;color:var(--white);transition:opacity 0.2s}.telefone:hover{opacity:0.8;text-decoration:none}
+    .cta-final{text-align:center;background:var(--bg-light);padding:3rem 2rem;border-radius:var(--radius-lg);margin:2rem 0}.cta-final h2{color:var(--primary);margin:0 0 1rem 0}.cta-final p{font-size:1.1rem;margin:0 0 2rem 0}
+    dl{margin:2rem 0}dt{font-weight:600;color:var(--primary);margin:1.5rem 0 0.5rem 0;font-size:1.1rem}dd{margin:0 0 1rem 0;padding-left:1rem;color:var(--text-light)}
+    footer{background:var(--text);color:var(--white);padding:2rem 0;text-align:center}footer p{margin:0;opacity:0.8}footer a{color:var(--white);opacity:0.8}footer a:hover{opacity:1}
+    h1,h2,h3{line-height:1.2}h2{color:var(--primary);margin:2rem 0 1rem 0;font-size:clamp(1.5rem,3vw,2rem)}h3{margin:1.5rem 0 0.5rem 0;font-size:1.25rem}
+    @media (max-width:768px){.container{padding:0 0.5rem}.hero{padding:2rem 0}.section{padding:2rem 0}.grid-2,.grid-3,.grid-4{grid-template-columns:1fr}.card{padding:1.5rem}.step{padding-left:2.5rem}.step::before{width:1.5rem;height:1.5rem;font-size:0.8rem}.cta-final{padding:2rem 1rem}}
+    @media (max-width:480px){.btn{padding:0.75rem 1.5rem;font-size:0.9rem}.card{padding:1rem}.contato{padding:1.5rem}.telefone{font-size:1rem}}
+    @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:0.01ms!important;animation-iteration-count:1!important;transition-duration:0.01ms!important}.btn:hover{transform:none}.card:hover{transform:none}}
+    .btn:focus-visible,.telefone:focus-visible,a:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
+    @media print{*{background:transparent!important;color:black!important;box-shadow:none!important;text-shadow:none!important}.btn{background:transparent!important;border:1px solid black!important}.hero{background:transparent!important;color:black!important}.contato{background:transparent!important;color:black!important;border:1px solid black!important}}
+  </style>
+</head>
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-N7Q7XMDD"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+
+  <header role="banner">
+    <div class="hero">
+      <div class="container">
+        <h1>Plano de Saúde — Compare e Escolha o Melhor para Você</h1>
+        <p>No planodesaude.wiki.br você encontra preços atualizados, rede credenciada completa e todas as informações essenciais das principais operadoras do Brasil.</p>
+        <a href="#comparar" class="btn">Compare agora os planos</a>
+      </div>
+    </div>
+  </header>
+
+  <main role="main">
+    <!-- Seção Hero -->
+    <section class="section">
+      <div class="container">
+        <div class="grid">
+          <div class="card">
+            <h3>🔍 Transparência</h3>
+            <p>Único site com preços e rede credenciada atualizados por operadora.</p>
+          </div>
+          <div class="card">
+            <h3>🏥 Informação completa</h3>
+            <p>Saiba exatamente quais hospitais, laboratórios e clínicas atendem cada plano.</p>
+          </div>
+          <div class="card">
+            <h3>📊 Comparação simples</h3>
+            <p>Compare lado a lado preços, coberturas e benefícios.</p>
+          </div>
+          <div class="card">
+            <h3>🙌 Independência</h3>
+            <p>Nosso objetivo é ajudar você a escolher, sem complicação.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Principais operadoras -->
+    <section class="section" id="comparar">
+      <div class="container">
+        <h2>Compare os principais planos de saúde</h2>
+        <div class="operadoras">
+          <div class="operadora">
+            <h3>Amil</h3>
+            <p>Tradição e ampla cobertura nacional</p>
+          </div>
+          <div class="operadora">
+            <h3>Hapvida NotreDame Intermédica</h3>
+            <p>Maior rede própria de hospitais e clínicas</p>
+          </div>
+          <div class="operadora">
+            <h3>SulAmérica</h3>
+            <p>Referência em saúde e qualidade de atendimento</p>
+          </div>
+          <div class="operadora">
+            <h3>Bradesco Saúde</h3>
+            <p>Forte presença em planos corporativos</p>
+          </div>
+          <div class="operadora">
+            <h3>Unimed</h3>
+            <p>A maior rede de cooperativas médicas do Brasil</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Como escolher -->
+    <section class="section">
+      <div class="container">
+        <h2>Como escolher o plano de saúde ideal?</h2>
+        <div class="steps">
+          <div class="step">
+            <h3>Defina seu perfil</h3>
+            <p>Individual, familiar ou empresarial. Cada tipo tem características específicas e preços diferenciados.</p>
+          </div>
+          <div class="step">
+            <h3>Verifique a rede credenciada</h3>
+            <p>Veja se inclui os hospitais e clínicas que você prefere. A proximidade dos prestadores é fundamental.</p>
+          </div>
+          <div class="step">
+            <h3>Compare coberturas e preços</h3>
+            <p>Planos regionais podem ser mais acessíveis; nacionais oferecem maior abrangência.</p>
+          </div>
+          <div class="step">
+            <h3>Considere carências e reajustes</h3>
+            <p>Detalhes que fazem diferença no longo prazo. Verifique os prazos de carência para cada procedimento.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <section class="section">
+      <div class="container">
+        <h2>Entre em contato para contratar</h2>
+        <p>Se já decidiu pela operadora, fale direto nos números oficiais:</p>
+        
+        <div class="contato">
+          <h3>Amil — Central de Vendas</h3>
+          <a href="tel:30044740" class="telefone">📞 3004-4740 (capitais)</a>
+          <a href="tel:08002081040" class="telefone">📞 0800-208-1040 (demais regiões)</a>
+        </div>
+
+        <div class="contato">
+          <h3>Hapvida | NotreDame Intermédica (GNDI) — Central de Vendas Saúde</h3>
+          <a href="tel:08007779070" class="telefone">📞 0800-777-9070</a>
+        </div>
+
+        <div class="contato">
+          <h3>SulAmérica</h3>
+          <a href="tel:08007273029" class="telefone">📞 Vendas (PME/empresarial): 0800-727-3029</a>
+          <a href="tel:40045900" class="telefone">📞 Central de Relacionamento: 4004-5900 (capitais)</a>
+          <a href="tel:08009700500" class="telefone">📞 0800-970-0500 (demais regiões)</a>
+        </div>
+
+        <div class="contato">
+          <h3>Bradesco Saúde — Central de Relacionamento</h3>
+          <a href="tel:40042700" class="telefone">📞 4004-2700 (capitais)</a>
+          <a href="tel:08007012700" class="telefone">📞 0800-701-2700 (demais regiões)</a>
+        </div>
+
+        <div class="contato">
+          <h3>Unimed</h3>
+          <a href="tel:08000166633" class="telefone">📞 0800-016-6633 (Seguros Unimed – Central 24h)</a>
+          <a href="tel:08009421930" class="telefone">📞 0800-942-1930 (Central Nacional Unimed – PME)</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" aria-labelledby="faq-title">
+      <div class="container">
+        <h2 id="faq-title">Perguntas frequentes</h2>
+        <dl>
+          <dt>Qual a diferença entre plano regional e nacional?</dt>
+          <dd>Planos regionais cobrem apenas uma região específica do país e costumam ter preços mais acessíveis. Planos nacionais oferecem cobertura em todo o território brasileiro, mas com valores mais altos.</dd>
+          
+          <dt>Como verificar se um hospital está na rede credenciada?</dt>
+          <dd>Você pode consultar diretamente no site da operadora ou ligar para a central de atendimento. É importante verificar antes de contratar, pois mudanças na rede podem ocorrer.</dd>
+          
+          <dt>Posso trocar de plano a qualquer momento?</dt>
+          <dd>Sim, mas é importante verificar as condições de carência do novo plano. Alguns procedimentos podem ter novos prazos de espera.</dd>
+          
+          <dt>O que são carências em planos de saúde?</dt>
+          <dd>Carências são períodos de espera para utilização de determinados procedimentos. Existem carências para consultas, exames, cirurgias e internações, que variam conforme a operadora e o tipo de procedimento.</dd>
+        </dl>
+        
+        <script type="application/ld+json">
+        {
+          "@context":"https://schema.org",
+          "@type":"FAQPage",
+          "mainEntity":[
+            {"@type":"Question","name":"Qual a diferença entre plano regional e nacional?","acceptedAnswer":{"@type":"Answer","text":"Planos regionais cobrem apenas uma região específica do país e costumam ter preços mais acessíveis. Planos nacionais oferecem cobertura em todo o território brasileiro, mas com valores mais altos."}},
+            {"@type":"Question","name":"Como verificar se um hospital está na rede credenciada?","acceptedAnswer":{"@type":"Answer","text":"Você pode consultar diretamente no site da operadora ou ligar para a central de atendimento. É importante verificar antes de contratar, pois mudanças na rede podem ocorrer."}},
+            {"@type":"Question","name":"Posso trocar de plano a qualquer momento?","acceptedAnswer":{"@type":"Answer","text":"Sim, mas é importante verificar as condições de carência do novo plano. Alguns procedimentos podem ter novos prazos de espera."}},
+            {"@type":"Question","name":"O que são carências em planos de saúde?","acceptedAnswer":{"@type":"Answer","text":"Carências são períodos de espera para utilização de determinados procedimentos. Existem carências para consultas, exames, cirurgias e internações, que variam conforme a operadora e o tipo de procedimento."}}
+          ]
+        }
+        </script>
+      </div>
+    </section>
+
+    <!-- CTA Final -->
+    <section class="section">
+      <div class="container">
+        <div class="cta-final">
+          <h2>Quer encontrar o plano perfeito para você ou sua família?</h2>
+          <p>Compare agora os planos de saúde das principais operadoras e escolha com segurança.</p>
+          <a href="#comparar" class="btn">Compare agora os planos de saúde</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer role="contentinfo">
+    <div class="container">
+      <p>No planodesaude.wiki.br você encontra informações sempre atualizadas sobre planos de saúde no Brasil, com foco em Amil, Hapvida NotreDame Intermédica, SulAmérica, Bradesco Saúde e Unimed. Nosso compromisso é oferecer transparência e ajudar você a tomar a melhor decisão.</p>
+      <p>&copy; <span id="year"></span> Plano de Saúde Wiki. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script defer>
+    // JavaScript Global - Plano de Saúde Wiki
+    (function() {
+        'use strict';
+
+        // Utilitários
+        const utils = {
+            debounce: function(func, wait) {
+                let timeout;
+                return function executedFunction(...args) {
+                    const later = () => {
+                        clearTimeout(timeout);
+                        func(...args);
+                    };
+                    clearTimeout(timeout);
+                    timeout = setTimeout(later, wait);
+                };
+            },
+            throttle: function(func, limit) {
+                let inThrottle;
+                return function() {
+                    const args = arguments;
+                    const context = this;
+                    if (!inThrottle) {
+                        func.apply(context, args);
+                        inThrottle = true;
+                        setTimeout(() => inThrottle = false, limit);
+                    }
+                };
+            }
+        };
+
+        // Smooth scroll para links internos
+        function initSmoothScroll() {
+            const links = document.querySelectorAll('a[href^="#"]');
+            
+            links.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    const href = this.getAttribute('href');
+                    if (href === '#') return;
+                    
+                    e.preventDefault();
+                    const target = document.querySelector(href);
+                    
+                    if (target) {
+                        const headerHeight = document.querySelector('header')?.offsetHeight || 0;
+                        const targetPosition = target.offsetTop - headerHeight - 20;
+                        
+                        window.scrollTo({
+                            top: targetPosition,
+                            behavior: 'smooth'
+                        });
+                        
+                        target.focus();
+                    }
+                });
+            });
+        }
+
+        // Animações de entrada para elementos
+        function initScrollAnimations() {
+            const animatedElements = document.querySelectorAll('.card, .operadora, .step');
+            
+            if ('IntersectionObserver' in window) {
+                const observer = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            entry.target.style.opacity = '1';
+                            entry.target.style.transform = 'translateY(0)';
+                        }
+                    });
+                }, {
+                    threshold: 0.1,
+                    rootMargin: '0px 0px -50px 0px'
+                });
+
+                animatedElements.forEach(el => {
+                    el.style.opacity = '0';
+                    el.style.transform = 'translateY(20px)';
+                    el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+                    observer.observe(el);
+                });
+            }
+        }
+
+        // Melhorar acessibilidade do teclado
+        function initKeyboardNavigation() {
+            document.addEventListener('keydown', function(e) {
+                if (e.key === 'Tab') {
+                    document.body.classList.add('keyboard-navigation');
+                }
+            });
+
+            document.addEventListener('mousedown', function() {
+                document.body.classList.remove('keyboard-navigation');
+            });
+
+            const cards = document.querySelectorAll('.card, .operadora');
+            cards.forEach(card => {
+                card.setAttribute('tabindex', '0');
+                card.addEventListener('keydown', function(e) {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                        e.preventDefault();
+                        const link = this.querySelector('a');
+                        if (link) {
+                            link.click();
+                        }
+                    }
+                });
+            });
+        }
+
+        // Analytics e tracking
+        function initAnalytics() {
+            const ctaButtons = document.querySelectorAll('.btn');
+            ctaButtons.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    if (typeof gtag !== 'undefined') {
+                        gtag('event', 'click', {
+                            event_category: 'CTA',
+                            event_label: this.textContent.trim()
+                        });
+                    }
+                });
+            });
+        }
+
+        // Performance de scroll
+        function initScrollOptimization() {
+            let ticking = false;
+
+            function updateScrollPosition() {
+                if (window.scrollY > 100) {
+                    document.body.classList.add('scrolled');
+                } else {
+                    document.body.classList.remove('scrolled');
+                }
+                ticking = false;
+            }
+
+            function requestTick() {
+                if (!ticking) {
+                    requestAnimationFrame(updateScrollPosition);
+                    ticking = true;
+                }
+            }
+
+            window.addEventListener('scroll', utils.throttle(requestTick, 16));
+        }
+
+        // Inicialização
+        function init() {
+            if (document.readyState === 'loading') {
+                document.addEventListener('DOMContentLoaded', init);
+                return;
+            }
+
+            initSmoothScroll();
+            initScrollAnimations();
+            initKeyboardNavigation();
+            initScrollOptimization();
+            
+            setTimeout(initAnalytics, 1000);
+
+            // Atualizar ano no footer
+            const yearElement = document.getElementById('year');
+            if (yearElement) {
+                yearElement.textContent = new Date().getFullYear();
+            }
+
+            console.log('Plano de Saúde Wiki - JavaScript inicializado');
+        }
+
+        init();
+    })();
+  </script>
+</body>
+</html>
+
