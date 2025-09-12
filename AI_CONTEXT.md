@@ -5,12 +5,19 @@
 - **Somente** HTML + CSS + JavaScript vanilla. Sem frameworks, sem bundlers, sem SSR.
 - Páginas **mobile-first**, rápidas, acessíveis e sem dependências externas desnecessárias.
 
+## 🎯 Estrutura de Arquivos (OBRIGATÓRIO)
+- **TODAS as páginas devem ter CSS e JavaScript INLINE** no mesmo arquivo HTML
+- **NÃO criar** arquivos separados de CSS ou JS
+- **NÃO usar** pastas `/assets/css/` ou `/assets/js/`
+- **Estrutura ideal**: apenas arquivos HTML na raiz + `img/` quando necessário
+- **Vantagens**: Zero requisições HTTP, deploy instantâneo, performance máxima
+
 ## Regras Gerais (obrigatórias)
 1. **Tecnologia**: apenas HTML, CSS e JS puros. Nada de frameworks, bibliotecas externas, nem imports de CDNs (salvo fontes/svgs estritamente necessárias).
 2. **Performance**: 
    - Lighthouse alvo: Performance ≥ 90, SEO ≥ 95, Acessibilidade ≥ 90.
-   - TTFB baixo (usar HTML estático), **CSS crítico inline** (até ~8–12KB) e CSS restante em arquivo único minificado.
-   - JS sempre **defer** (ou no fim do `body`), evitar bloqueio de render.
+   - TTFB baixo (usar HTML estático), **TODO CSS inline** no `<head>`.
+   - **TODO JavaScript inline** no final do `<body>` com `defer`.
    - Imagens responsivas (`<img srcset>`), formatos modernos quando possível (webp/avif), `width/height` definidos.
 3. **SEO On-Page**:
    - Uma **palavra-chave foco** por página (definir no topo do arquivo ao criar).
@@ -50,8 +57,8 @@
 - [ ] Conteúdo original e escaneável (sumário, H2/H3, listas, imagens com `alt`).
 - [ ] Links internos (incluir 2–4 para páginas relevantes).
 - [ ] JSON-LD adequado (WebPage/Article + BreadcrumbList; FAQ se houver).
-- [ ] CSS crítico inline + restante minificado; fontes otimizadas.
-- [ ] JS `defer`; sem bloqueio; sem libs externas.
+- [ ] **TODO CSS inline** no `<head>` (não criar arquivos separados).
+- [ ] **TODO JavaScript inline** no final do `<body>` com `defer`.
 - [ ] **GOOGLE TAG MANAGER** incluído no head e body (OBRIGATÓRIO).
 - [ ] Teste mobile (quebra de layout, tipografia, CLS).
 - [ ] Verificar Lighthouse (Perf/SEO/A11y).
@@ -59,10 +66,11 @@
 - [ ] Revisar ortografia e consistência de tom.
 
 ## Convenções de Arquivos
-- Páginas em `/pages/` com nomes descritivos: `termo-principal.html`.
-- Assets em `/assets/` (`/assets/img`, `/assets/css`, `/assets/js`).
-- Um CSS global (`/assets/css/styles.min.css`) + CSS crítico inline por página.
-- JS global mínimo (`/assets/js/main.js`) + JS específico por página se necessário.
+- **Páginas na raiz** com nomes descritivos: `termo-principal.html`.
+- **Estrutura ultra-simplificada**: apenas arquivos HTML na raiz.
+- **CSS e JS inline**: cada página contém seu próprio CSS e JavaScript.
+- **Imagens**: pasta `img/` na raiz quando necessário.
+- **Vantagens**: Zero requisições HTTP, deploy instantâneo, performance máxima.
 
 ## Template HTML Base (SEO + Mobile + GTM)
 ```html
@@ -98,18 +106,33 @@
   <meta name="twitter:description" content="<!-- descrição -->" />
   <meta name="twitter:image" content="https://www.exemplo.com.br/assets/img/og.jpg" />
 
-  <!-- CSS crítico inline (até ~12KB) -->
+  <!-- CSS COMPLETO inline (não usar arquivos externos) -->
   <style>
-    :root { line-height: 1.5; }
-    * { box-sizing: border-box; }
-    body { margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; color:#111; background:#fff; }
-    img { max-width:100%; height:auto; }
-    a { color:inherit; text-decoration: underline; }
-    header, main, footer { width: min(92ch, 92%); margin-inline: auto; }
-    .container { padding: 16px 0; }
-    .btn { display:inline-block; padding:12px 16px; border-radius:8px; border:1px solid #ddd; text-decoration:none; }
-    /* Evitar CLS para imagens/iframes */
-    img, iframe { display:block; }
+    /* Reset e base */
+    *,*::before,*::after{box-sizing:border-box}html{line-height:1.15;-webkit-text-size-adjust:100%}body{margin:0;font-family:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;line-height:1.6;color:#1f2937;background:#fff}h1,h2,h3,h4,h5,h6{margin:0;font-weight:600;line-height:1.2}p{margin:0 0 1rem 0}a{color:#2563eb;text-decoration:none;transition:color 0.2s}a:hover{color:#1e40af;text-decoration:underline}img{max-width:100%;height:auto;display:block}ul,ol{margin:0;padding:0}li{list-style:none}button,input,select,textarea{font-family:inherit;font-size:inherit;line-height:inherit;margin:0}button{cursor:pointer;border:none;background:none}table{border-collapse:collapse;border-spacing:0}
+    
+    /* Variáveis CSS */
+    :root{--primary:#2563eb;--primary-dark:#1e40af;--accent:#3b82f6;--text:#1f2937;--text-light:#6b7280;--bg-light:#f9fafb;--border:#e5e7eb;--success:#059669;--white:#fff;--shadow:0 2px 8px rgba(0,0,0,0.1);--shadow-lg:0 4px 12px rgba(0,0,0,0.15);--radius:8px;--radius-lg:12px;--transition:all 0.2s ease}
+    
+    /* Layout */
+    .container{width:min(1200px,95%);margin:0 auto;padding:0 1rem}.grid{display:grid;gap:2rem}.grid-2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}.grid-3{grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}.grid-4{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+    
+    /* Componentes */
+    .btn{display:inline-block;padding:1rem 2rem;background:var(--primary);color:var(--white);border-radius:var(--radius);font-weight:600;text-decoration:none;transition:var(--transition);border:1px solid var(--primary)}.btn:hover{background:var(--primary-dark);transform:translateY(-2px);box-shadow:var(--shadow-lg);text-decoration:none}
+    
+    .card{background:var(--white);padding:2rem;border-radius:var(--radius-lg);box-shadow:var(--shadow);border:1px solid var(--border);transition:var(--transition)}.card:hover{transform:translateY(-2px);box-shadow:0 4px 16px rgba(0,0,0,0.15)}.card h3{color:var(--primary);margin:0 0 1rem 0;font-size:1.25rem}.card p{margin:0;color:var(--text-light)}
+    
+    .hero{background:linear-gradient(135deg,var(--primary) 0%,var(--primary-dark) 100%);color:var(--white);padding:3rem 0;text-align:center}.hero h1{font-size:clamp(2rem,4vw,3rem);margin:0 0 1rem 0;font-weight:700}.hero p{font-size:1.2rem;margin:0 0 2rem 0;opacity:0.9}
+    
+    .section{padding:3rem 0}.section:nth-child(even){background:var(--bg-light)}
+    
+    /* Responsive */
+    @media (max-width:768px){.container{padding:0 0.5rem}.hero{padding:2rem 0}.section{padding:2rem 0}.grid-2,.grid-3,.grid-4{grid-template-columns:1fr}.card{padding:1.5rem}}
+    @media (max-width:480px){.btn{padding:0.75rem 1.5rem;font-size:0.9rem}.card{padding:1rem}}
+    
+    /* Acessibilidade */
+    .btn:focus-visible,a:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
+    @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:0.01ms!important;animation-iteration-count:1!important;transition-duration:0.01ms!important}.btn:hover{transform:none}.card:hover{transform:none}}
   </style>
 
   <!-- JSON-LD (ajuste conforme o tipo de página) -->
@@ -131,9 +154,7 @@
   }
   </script>
 
-  <!-- CSS adicional minificado -->
-  <link rel="preload" href="/assets/css/styles.min.css" as="style" />
-  <link rel="stylesheet" href="/assets/css/styles.min.css" />
+  <!-- CSS está 100% inline acima - não usar arquivos externos -->
 </head>
 <body>
   <!-- Google Tag Manager (noscript) -->
@@ -198,8 +219,79 @@
   </footer>
 
   <script defer>
-    // UX mínima e sem bloqueio
-    document.getElementById('year').textContent = new Date().getFullYear();
+    // JavaScript COMPLETO inline (não usar arquivos externos)
+    (function() {
+        'use strict';
+        
+        // Utilitários
+        const utils = {
+            debounce: function(func, wait) {
+                let timeout;
+                return function executedFunction(...args) {
+                    const later = () => {
+                        clearTimeout(timeout);
+                        func(...args);
+                    };
+                    clearTimeout(timeout);
+                    timeout = setTimeout(later, wait);
+                };
+            },
+            throttle: function(func, limit) {
+                let inThrottle;
+                return function() {
+                    const args = arguments;
+                    const context = this;
+                    if (!inThrottle) {
+                        func.apply(context, args);
+                        inThrottle = true;
+                        setTimeout(() => inThrottle = false, limit);
+                    }
+                };
+            }
+        };
+
+        // Smooth scroll para links internos
+        function initSmoothScroll() {
+            const links = document.querySelectorAll('a[href^="#"]');
+            links.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    const href = this.getAttribute('href');
+                    if (href === '#') return;
+                    e.preventDefault();
+                    const target = document.querySelector(href);
+                    if (target) {
+                        const headerHeight = document.querySelector('header')?.offsetHeight || 0;
+                        const targetPosition = target.offsetTop - headerHeight - 20;
+                        window.scrollTo({
+                            top: targetPosition,
+                            behavior: 'smooth'
+                        });
+                        target.focus();
+                    }
+                });
+            });
+        }
+
+        // Inicialização
+        function init() {
+            if (document.readyState === 'loading') {
+                document.addEventListener('DOMContentLoaded', init);
+                return;
+            }
+            
+            initSmoothScroll();
+            
+            // Atualizar ano no footer
+            const yearElement = document.getElementById('year');
+            if (yearElement) {
+                yearElement.textContent = new Date().getFullYear();
+            }
+            
+            console.log('Página carregada com JavaScript inline');
+        }
+
+        init();
+    })();
   </script>
 </body>
 </html>
